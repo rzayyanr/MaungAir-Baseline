@@ -1,0 +1,11 @@
+<archimate:AssociationRelationship
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:archimate="http://www.archimatetool.com/archimate"
+    id="id-efefe7813755454c9c530770b0b56842">
+  <source
+      xsi:type="archimate:Gap"
+      href="Gap_id-b2ad04a93cb54ede99ac7d8a8772ee80.xml#id-b2ad04a93cb54ede99ac7d8a8772ee80"/>
+  <target
+      xsi:type="archimate:Plateau"
+      href="Plateau_id-6ad560c3762e4fe691363d1891fbd239.xml#id-6ad560c3762e4fe691363d1891fbd239"/>
+</archimate:AssociationRelationship>
