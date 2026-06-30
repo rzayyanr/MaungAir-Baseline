@@ -275,15 +275,6 @@
     </sourceConnections>
     <sourceConnections
         xsi:type="archimate:DiagramModelArchimateConnection"
-        id="id-364c665ced1b41da94ebd9119b95dbf6"
-        source="id-a066a1726afe4f019e11b75ca0f91d64"
-        target="id-2e1c4c8fe99741e6b2201febb804421b">
-      <archimateRelationship
-          xsi:type="archimate:CompositionRelationship"
-          href="CompositionRelationship_id-c2ddc4d7e1ae474482907e9599113e57.xml#id-c2ddc4d7e1ae474482907e9599113e57"/>
-    </sourceConnections>
-    <sourceConnections
-        xsi:type="archimate:DiagramModelArchimateConnection"
         id="id-dddf2f78f552487b91fece3cf5587969"
         source="id-a066a1726afe4f019e11b75ca0f91d64"
         target="id-b24aaa9f3ba84ccfacc57f97c8a1b063">
@@ -332,19 +323,6 @@
         y="456"
         width="169"
         height="625"/>
-    <children
-        xsi:type="archimate:DiagramModelArchimateObject"
-        id="id-2e1c4c8fe99741e6b2201febb804421b"
-        targetConnections="id-364c665ced1b41da94ebd9119b95dbf6">
-      <bounds
-          x="24"
-          y="36"
-          width="120"
-          height="55"/>
-      <archimateElement
-          xsi:type="archimate:BusinessActor"
-          href="BusinessActor_id-0473827ebfa943a0a6d6c6569550cc47.xml#id-0473827ebfa943a0a6d6c6569550cc47"/>
-    </children>
     <children
         xsi:type="archimate:DiagramModelArchimateObject"
         id="id-b24aaa9f3ba84ccfacc57f97c8a1b063"
